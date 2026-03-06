@@ -1,0 +1,14 @@
+[project]
+name = "hello-python"
+version = "0.1.0"
+description = "PythonでHello World"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+hello-python = "hello_python.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
